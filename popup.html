@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            width: 350px;
+            background-color: #1a1a1a;
+            color: #ecf0f1;
+            font-family: 'Segoe UI', sans-serif;
+            padding: 10px;
+        }
+        h3 {
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 5px;
+            margin-top: 0;
+            text-align: center;
+        }
+        .video-item {
+            background: #2c3e50;
+            margin-bottom: 8px;
+            padding: 8px;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+        }
+        .site-name {
+            color: #3498db;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 2px;
+        }
+        .video-time {
+            color: #95a5a6;
+            font-size: 11px;
+        }
+        button.delete-btn {
+            background: #c0392b;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+        button.delete-btn:hover { background: #e74c3c; }
+        
+        #clearAll {
+            width: 100%;
+            background: #e67e22;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        #clearAll:hover { background: #d35400; }
+        .no-data { text-align: center; color: #7f8c8d; padding: 20px; }
+    </style>
+</head>
+<body>
+    <h3>📼 Kayıtlı Videolar</h3>
+    <div id="liste"></div>
+    <button id="clearAll">🧹 Geçmişi Tamamen Temizle</button>
+    <script src="popup.js"></script>
+</body>
+</html>
